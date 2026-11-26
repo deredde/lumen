@@ -1,0 +1,38 @@
+<!-- @dsCard group="Fondamenta" height=384 -->
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Palette · anteprima</title><style>
+html,body{margin:0;background:var(--ground)}body{min-height:100vh}
+.p{padding:24px;display:flex;flex-direction:column;gap:20px;min-height:100vh;box-sizing:border-box}
+.p-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.p-col{display:flex;flex-direction:column;gap:14px}
+.p-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.p-lab{font:600 11px/14px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.p-pop{position:relative;min-height:200px}
+.p-fs{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.p-phone{position:relative;width:360px;max-width:100%;border-radius:32px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0);background:var(--ground);flex:none}
+.p-desk{position:relative;width:100%;border-radius:20px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0)}
+.pg-scroll{position:absolute;inset:0;overflow:auto;scrollbar-width:none}.pg-scroll::-webkit-scrollbar{display:none}.p-sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}.p-sw div{border-radius:12px;overflow:hidden;border:1px solid var(--line-subtle);font:600 11px/14px var(--font-sans)}.p-sw div i{display:block;height:40px;background:var(--v)}.p-sw div span{display:block;padding:6px 8px;color:var(--ink-muted)}
+.p-dot{width:34px;height:34px;border-radius:50%;border:2px solid var(--line-subtle);background:var(--c);cursor:pointer}.p-dot[aria-pressed=true]{box-shadow:0 0 0 2px var(--ground),0 0 0 4px var(--ink)}
+</style></head>
+<body>
+<div class="ds ds-backdrop p">
+<div class="p-row" id="sw"></div>
+<div class="ds-glass ds-pad p-col" id="stage">
+  <p class="t-meta" id="note"></p>
+  <div class="p-row"><button class="ds-btn ds-btn--primary">Prenota ora</button><button class="ds-btn">Aggiungi ai preferiti</button><span class="ds-status ds-status--accent"><svg class="i i--sm"><use href="#i-star"/></svg> Più scelto</span><span class="ds-status ds-status--ok"><svg class="i i--sm"><use href="#i-check"/></svg> Confermato</span></div>
+  <div class="p-sw" id="chips"></div>
+</div>
+</div>
+<script>
+Lumen.boot();
+const C=[['#C0202C','Cremisi'],['#2563EB','Blu'],['#16A34A','Verde'],['#7C3AED','Viola'],['#F59E0B','Ambra'],['#0D9488','Petrolio'],['#EC4899','Rosa'],['#334155','Ardesia']];
+const sw=document.getElementById('sw');const root=document.querySelector('.ds');const mode=document.documentElement.getAttribute('data-theme')||'dark';
+const names=['primary','primary-deep','accent-fill','glow-mid','ground','ink','success','danger','chart-1','chart-2','chart-3','chart-4','chart-5','chart-6','chart-7','chart-8'];
+function go(h){const r=Lumen.recolor(h,{target:root,mode});[...sw.children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===h));const t=r.themes[mode==='light'?'light':'dark'];const ok=t.checks.filter(c=>c.pass).length;
+document.getElementById('note').textContent='Primario '+r.primary.hex+(r.primary.adjusted?' (spostato da '+r.input.hex+' per reggere 4,5:1)':'')+' · accento '+(r.accent.rule==='gold'?'oro':'complementare')+' · '+ok+' su '+t.checks.length+' coppie superate nel tema '+(mode==='light'?'chiaro':'scuro')+'.';
+document.getElementById('chips').innerHTML=names.map(n=>'<div><i style="--v:var(--'+n+')"></i><span>'+n+'</span></div>').join('');}
+C.forEach(([h,n])=>{const b=document.createElement('button');b.className='p-dot';b.style.setProperty('--c',h);b.dataset.c=h;b.title=n;b.setAttribute('aria-label',n);b.onclick=()=>go(h);sw.appendChild(b)});go('#C0202C');
+</script>
+</body>
+</html>

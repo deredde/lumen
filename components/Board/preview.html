@@ -1,0 +1,28 @@
+<!-- @dsCard group="Dati" height=328 -->
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Board · anteprima</title><style>
+html,body{margin:0;background:var(--ground)}body{min-height:100vh}
+.p{padding:24px;display:flex;flex-direction:column;gap:20px;min-height:100vh;box-sizing:border-box}
+.p-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.p-col{display:flex;flex-direction:column;gap:14px}
+.p-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.p-lab{font:600 11px/14px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.p-pop{position:relative;min-height:200px}
+.p-fs{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.p-phone{position:relative;width:360px;max-width:100%;border-radius:32px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0);background:var(--ground);flex:none}
+.p-desk{position:relative;width:100%;border-radius:20px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0)}
+.pg-scroll{position:absolute;inset:0;overflow:auto;scrollbar-width:none}.pg-scroll::-webkit-scrollbar{display:none}
+</style></head>
+<body>
+<div class="ds ds-backdrop p">
+<div class="ds-board"><div class="ds-board__col"><div class="ds-board__head"><b class="t-card-title">Da preparare</b><span class="ds-count ds-count--muted">3</span></div><div class="ds-kcard"><b class="t-body-strong">#1043 · Sara Rinaldi</b><span class="t-meta">2 articoli · Express</span><div class="ds-kcard__foot"><span class="ds-status ds-status--warn">Entro le 13</span><span class="ds-avatar ds-avatar--sm">RT</span></div></div><div class="ds-kcard is-dragging"><b class="t-body-strong">#1044 · Paolo Riva</b><span class="t-meta">1 articolo</span></div></div>
+<div class="ds-board__col"><div class="ds-board__head"><b class="t-card-title">In preparazione</b><span class="ds-count ds-count--muted">1</span></div><div class="ds-board__drop"></div><div class="ds-kcard"><b class="t-body-strong">#1042 · Giulia Ferri</b><span class="t-meta">Aero 3 · 42</span><div class="ds-kcard__foot"><span class="ds-status ds-status--info">Etichetta pronta</span><span class="ds-avatar ds-avatar--sm">MB</span></div></div></div>
+<div class="ds-board__col"><div class="ds-board__head"><b class="t-card-title">Spediti</b><span class="ds-count ds-count--muted">12</span></div><div class="ds-kcard"><b class="t-body-strong">#1039 · Elena Conti</b><span class="ds-status ds-status--ok"><svg class="i i--sm"><use href="#i-check"/></svg> Consegnato</span></div></div></div>
+</div>
+<script>
+Lumen.boot();
+
+</script>
+</body>
+</html>

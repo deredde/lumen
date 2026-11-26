@@ -1,0 +1,14 @@
+{
+  "name": "Lumen",
+  "primary": "#C0202C",
+  "themes": ["dark", "light"],
+  "accent": "auto",
+  "inkTint": "accent",
+  "neutralChroma": "auto",
+  "preferLightText": 0.08,
+  "font": {
+    "sans": "Inter",
+    "display": "Inter",
+    "googleFonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+  }
+}

@@ -1,0 +1,26 @@
+<!-- @dsCard group="Dati" height=421 -->
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Chat · anteprima</title><style>
+html,body{margin:0;background:var(--ground)}body{min-height:100vh}
+.p{padding:24px;display:flex;flex-direction:column;gap:20px;min-height:100vh;box-sizing:border-box}
+.p-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.p-col{display:flex;flex-direction:column;gap:14px}
+.p-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.p-lab{font:600 11px/14px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.p-pop{position:relative;min-height:200px}
+.p-fs{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.p-phone{position:relative;width:360px;max-width:100%;border-radius:32px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0);background:var(--ground);flex:none}
+.p-desk{position:relative;width:100%;border-radius:20px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0)}
+.pg-scroll{position:absolute;inset:0;overflow:auto;scrollbar-width:none}.pg-scroll::-webkit-scrollbar{display:none}
+</style></head>
+<body>
+<div class="ds ds-backdrop p">
+<div class="ds-glass ds-pad-lg p-col" style="max-width:440px"><div class="ds-chat"><span class="ds-chat__day">Oggi</span><div class="ds-bubble">Ciao! Domani la lezione è confermata?</div><span class="ds-bubble__meta" style="align-self:flex-start">10:02</span><div class="ds-bubble ds-bubble--me">Sì, alle 18:30 in sala B. Porta l'asciugamano.</div><span class="ds-bubble__meta">10:04 · Letto</span><div class="ds-bubble ds-typing" aria-label="Sta scrivendo"><i></i><i></i><i></i></div></div><div class="ds-composer ds-glass--thick"><button class="ds-icon-btn ds-icon-btn--sm" aria-label="Allega"><svg class="i"><use href="#i-plus"/></svg></button><textarea rows="1" placeholder="Scrivi un messaggio" aria-label="Messaggio"></textarea><button class="ds-icon-btn ds-icon-btn--sm ds-icon-btn--primary" aria-label="Invia"><svg class="i"><use href="#i-send"/></svg></button></div></div>
+</div>
+<script>
+Lumen.boot();
+
+</script>
+</body>
+</html>

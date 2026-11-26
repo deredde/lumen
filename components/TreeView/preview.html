@@ -1,0 +1,26 @@
+<!-- @dsCard group="Dati" height=296 -->
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TreeView · anteprima</title><style>
+html,body{margin:0;background:var(--ground)}body{min-height:100vh}
+.p{padding:24px;display:flex;flex-direction:column;gap:20px;min-height:100vh;box-sizing:border-box}
+.p-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.p-col{display:flex;flex-direction:column;gap:14px}
+.p-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.p-lab{font:600 11px/14px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.p-pop{position:relative;min-height:200px}
+.p-fs{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.p-phone{position:relative;width:360px;max-width:100%;border-radius:32px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0);background:var(--ground);flex:none}
+.p-desk{position:relative;width:100%;border-radius:20px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0)}
+.pg-scroll{position:absolute;inset:0;overflow:auto;scrollbar-width:none}.pg-scroll::-webkit-scrollbar{display:none}
+</style></head>
+<body>
+<div class="ds ds-backdrop p">
+<div class="ds-glass ds-pad" style="max-width:380px"><ul class="ds-tree" role="tree"><li aria-expanded="true"><button class="ds-tree__row" role="treeitem"><span class="ds-tree__caret"><svg class="i"><use href="#i-next"/></svg></span><svg class="i"><use href="#i-building"/></svg>Milano<span class="t-meta">3</span></button><ul><li aria-expanded="true"><button class="ds-tree__row" role="treeitem"><span class="ds-tree__caret"><svg class="i"><use href="#i-next"/></svg></span><svg class="i"><use href="#i-pin"/></svg>Isola<span class="t-meta">2</span></button><ul><li><button class="ds-tree__row" role="treeitem" aria-selected="true"><span class="ds-tree__caret"></span><svg class="i"><use href="#i-grid"/></svg>Sala Luce<span class="t-meta">18 posti</span></button></li><li><button class="ds-tree__row" role="treeitem"><span class="ds-tree__caret"></span><svg class="i"><use href="#i-grid"/></svg>Sala Vetro<span class="t-meta">12 posti</span></button></li></ul></li><li aria-expanded="false"><button class="ds-tree__row" role="treeitem"><span class="ds-tree__caret"><svg class="i"><use href="#i-next"/></svg></span><svg class="i"><use href="#i-pin"/></svg>Navigli<span class="t-meta">1</span></button><ul><li><button class="ds-tree__row" role="treeitem"><span class="ds-tree__caret"></span><svg class="i"><use href="#i-grid"/></svg>Sala unica</button></li></ul></li></ul></li><li aria-expanded="false"><button class="ds-tree__row" role="treeitem"><span class="ds-tree__caret"><svg class="i"><use href="#i-next"/></svg></span><svg class="i"><use href="#i-building"/></svg>Torino<span class="t-meta">2</span></button><ul><li><button class="ds-tree__row" role="treeitem"><span class="ds-tree__caret"></span><svg class="i"><use href="#i-pin"/></svg>Centro</button></li></ul></li></ul></div>
+</div>
+<script>
+Lumen.boot();
+
+</script>
+</body>
+</html>

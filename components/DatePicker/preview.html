@@ -1,0 +1,33 @@
+<!-- @dsCard group="Date e ore" height=497 -->
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>DatePicker · anteprima</title><style>
+html,body{margin:0;background:var(--ground)}body{min-height:100vh}
+.p{padding:24px;display:flex;flex-direction:column;gap:20px;min-height:100vh;box-sizing:border-box}
+.p-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.p-col{display:flex;flex-direction:column;gap:14px}
+.p-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.p-lab{font:600 11px/14px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.p-pop{position:relative;min-height:200px}
+.p-fs{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.p-phone{position:relative;width:360px;max-width:100%;border-radius:32px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0);background:var(--ground);flex:none}
+.p-desk{position:relative;width:100%;border-radius:20px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0)}
+.pg-scroll{position:absolute;inset:0;overflow:auto;scrollbar-width:none}.pg-scroll::-webkit-scrollbar{display:none}
+</style></head>
+<body>
+<div class="ds ds-backdrop p">
+<div class="p-grid" style="align-items:start;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+<div class="ds-datepicker ds-glass--thick"><div class="ds-datepicker__head"><button class="ds-icon-btn ds-icon-btn--sm" aria-label="Mese prima"><svg class="i"><use href="#i-back"/></svg></button><b class="ds-datepicker__title">dicembre 2026</b><button class="ds-icon-btn ds-icon-btn--sm" aria-label="Mese dopo"><svg class="i"><use href="#i-next"/></svg></button></div><div class="ds-month" id="m1"></div></div>
+<div class="ds-datepicker ds-glass--thick"><div class="ds-datepicker__presets"><button class="ds-chip">Questo weekend</button><button class="ds-chip" aria-pressed="true">Settimana prossima</button></div><div class="ds-datepicker__head"><button class="ds-icon-btn ds-icon-btn--sm" aria-label="Mese prima"><svg class="i"><use href="#i-back"/></svg></button><b class="ds-datepicker__title">dicembre 2026</b><button class="ds-icon-btn ds-icon-btn--sm" aria-label="Mese dopo"><svg class="i"><use href="#i-next"/></svg></button></div><div class="ds-month" id="m2"></div><div class="ds-datepicker__foot"><span class="t-meta"><b style="color:var(--ink)">7 – 11 dic</b> · 4 notti</span><button class="ds-btn ds-btn--primary ds-btn--sm">Conferma</button></div></div></div>
+</div>
+<script>
+Lumen.boot();
+function month(id,o){const dow=['lun','mar','mer','gio','ven','sab','dom'];let h=dow.map(d=>'<span class="ds-month__dow">'+d+'</span>').join('');const first=1;/* 1 dic 2026 è martedì */
+const lead=1;for(let i=0;i<lead;i++)h+='<span class="ds-month__day is-out">'+(30+i)+'</span>';
+for(let d=1;d<=31;d++){let c='ds-month__day',a='';if(d===3)c+=' is-today';if(o.sel===d)a=' aria-selected="true"';if(o.a&&d===o.a)c+=' is-start';if(o.b&&d===o.b)c+=' is-end';if(o.a&&d>o.a&&d<o.b)c+=' is-range';if(o.off&&o.off.includes(d))a+=' aria-disabled="true"';if(o.dot&&o.dot.includes(d))c+=' has-dot';
+const pr=o.price&&!(o.off||[]).includes(d)?'<span class="ds-month__price">'+(d%6===0?'€ 99':'€ 140')+'</span>':'';h+='<button class="'+c+'"'+a+'>'+d+pr+'</button>'}
+document.getElementById(id).innerHTML=h}
+month('m1',{sel:18,dot:[5,12,18,19,26],off:[1,2]});month('m2',{a:7,b:11,off:[14,15,16],price:true});
+</script>
+</body>
+</html>

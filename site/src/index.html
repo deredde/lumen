@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="it" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lumen Design System</title>
+{{META:home}}
+<link rel="stylesheet" href="assets/lumen/tokens.css">
+<link rel="stylesheet" href="assets/lumen/bundle.css">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/lumen/bundle.js"></script>
+<script src="assets/common.js"></script>
+</head>
+<body class="ds site home">
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<div class="nav-wrap">
+  <header class="ds-topbar ds-glass--thick site-nav">
+    <a class="ds-brand" href="./" aria-label="Lumen, pagina iniziale"><span class="ds-brand__mark"><svg class="i i--sm"><use href="#i-spark"/></svg></span>Lumen</a>
+    <nav class="ds-topnav nav-links" aria-label="Sezioni">
+      <a class="ds-nav__item" href="#ai">AI</a>
+      <a class="ds-nav__item" href="#colore">Colore</a>
+      <a class="ds-nav__item" href="docs.html#c-Button">Componenti</a>
+      <a class="ds-nav__item" href="docs.html#p-illustrazioni">Illustrazioni</a>
+    </nav>
+    <div class="nav-end">
+      <a class="ds-icon-btn hide-sm" href="https://github.com/deredde/lumen" target="_blank" rel="noopener" aria-label="Lumen su GitHub"><i data-i="github" data-s="20"></i></a>
+      <button class="ds-icon-btn" id="theme-btn" type="button" aria-label="Cambia tema"></button>
+      <a class="ds-btn ds-btn--primary ds-btn--sm" href="docs.html">Documentazione</a>
+    </div>
+  </header>
+</div>
+
+<main>
+  <section class="wrap hero">
+    <div class="hero-txt">
+      <span class="ds-eyebrow"><b>Nuovo</b>{{COMPS}} componenti, solo CSS</span>
+      <h1>Dai carattere al prodotto. <em>Da un solo colore.</em></h1>
+      <p class="lead">Lumen è un design system con il vetro, la luce del brand e un generatore che da un primario calcola tutti gli altri colori. Per app al pubblico, prenotazioni, negozi, eventi e landing che devono restare in mente.</p>
+      <div class="cta">
+        <a class="ds-btn ds-btn--primary ds-btn--lg" href="docs.html">Apri la documentazione <svg class="i"><use href="#i-arrow-right"/></svg></a>
+        <a class="ds-btn ds-btn--ghost ds-btn--lg" href="https://github.com/deredde/lumen" target="_blank" rel="noopener"><i data-i="github" data-s="20"></i> GitHub</a>
+      </div>
+      <div class="install ds-glass">
+        <div class="install-head"><span class="t-label">Inizia subito</span><span class="t-label">Senza dipendenze</span></div>
+        <div id="install"></div>
+      </div>
+    </div>
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="stage-glow"></div>
+      <div class="stage-in" id="stage-in"></div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="Cosa c'è dentro">
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="mq"></div></div>
+  </section>
+
+  <div class="wrap">
+    <section class="feat ai rv" id="ai">
+      <div class="feat-txt">
+        <span class="ds-tile ds-tile--primary feat-ico"><i data-i="bot" data-s="22"></i></span>
+        <h2>Un'AI che conosce Lumen e ti guida.</h2>
+        <p>Nella repo ci sono le istruzioni per Claude, Codex e le altre AI. Chi costruisce con Lumen chiede quello che gli serve, e l'AI lavora come il sistema è pensato.</p>
+        <ul class="ai-list">
+          <li><i data-i="shield-check" data-s="18"></i><span><b>Ti ferma prima dell'errore.</b> Due primari, la luce del brand ovunque, un vetro nel vetro: te lo dice prima di scrivere il codice.</span></li>
+          <li><i data-i="message-question" data-s="18"></i><span><b>Ti dice sempre il perché.</b> Cosa succede a chi usa il prodotto, e come si fa in Lumen.</span></li>
+          <li><i data-i="git-commit" data-s="18"></i><span><b>Se insisti, lo fa.</b> E segna la deroga nel codice, così chi arriva dopo sa che è voluta.</span></li>
+        </ul>
+        <div class="chips"><span class="ds-chip">CLAUDE.md</span><span class="ds-chip">AGENTS.md</span><span class="ds-chip">regole.md</span><span class="ds-chip">llms.txt</span></div>
+        <a class="more" href="https://github.com/deredde/lumen/blob/main/CLAUDE.md" target="_blank" rel="noopener">Leggi le istruzioni per le AI <svg class="i i--sm"><use href="#i-arrow-right"/></svg></a>
+      </div>
+      <div class="demo ds-glass"><div class="demo-in" id="d-ai"></div></div>
+    </section>
+
+    <section class="feat flip rv" id="colore">
+      <div class="feat-txt">
+        <span class="ds-tile ds-tile--primary feat-ico"><i data-i="palette" data-s="22"></i></span>
+        <h2>Un colore. Tutto il sistema.</h2>
+        <p>Scegli il primario: fondi, vetri, testi, luce del brand, stati, grafici e illustrazioni si ricalcolano in OKLCH, con il contrasto verificato coppia per coppia. Prova qui: cambia il riquadro accanto, il sito resta cremisi.</p>
+        <div class="swatches big" id="page-sw" role="group" aria-label="Primario di prova"></div>
+        <p class="hint t-meta" id="page-sw-v"></p>
+        <a class="more" href="docs.html#p-colore">Come funziona il generatore <svg class="i i--sm"><use href="#i-arrow-right"/></svg></a>
+      </div>
+      <div class="demo ds-glass"><div class="demo-in" id="d-color"></div></div>
+    </section>
+
+    <section class="feat rv">
+      <div class="feat-txt">
+        <span class="ds-tile ds-tile--primary feat-ico"><i data-i="layers" data-s="22"></i></span>
+        <h2>Vetro, luce e una cosa sola in evidenza.</h2>
+        <p>Il vetro contiene, dentro il vetro tutto è piatto. La luce del brand cade una volta per schermata, sull'oggetto che conta adesso: l'abbonamento, il biglietto, il momento.</p>
+        <div class="chips"><span class="ds-chip">Materials</span><span class="ds-chip">HomePage</span><span class="ds-chip">MediaCard</span><span class="ds-chip">BottomNav</span></div>
+        <a class="more" href="docs.html#c-Materials">Vedi i materiali <svg class="i i--sm"><use href="#i-arrow-right"/></svg></a>
+      </div>
+      <div class="demo ds-glass"><div class="demo-in" id="d-glass"></div></div>
+    </section>
+
+    <section class="feat flip rv">
+      <div class="feat-txt">
+        <span class="ds-tile ds-tile--primary feat-ico"><i data-i="ticket" data-s="22"></i></span>
+        <h2>Dal primo tocco al biglietto.</h2>
+        <p>Dieci pagine complete: home, dettaglio, percorso a passi, conferma, accesso, dashboard, elenco, landing, impostazioni, primo avvio. Il prezzo resta in basso, il momento si festeggia una volta.</p>
+        <div class="chips"><span class="ds-chip">CheckoutPage</span><span class="ds-chip">SelectionCard</span><span class="ds-chip">ConfirmationPage</span><span class="ds-chip">Ticket</span></div>
+        <a class="more" href="docs.html#c-CheckoutPage">Vedi le pagine <svg class="i i--sm"><use href="#i-arrow-right"/></svg></a>
+      </div>
+      <div class="demo ds-glass"><div class="demo-in" id="d-flow"></div></div>
+    </section>
+
+    <section class="feat rv">
+      <div class="feat-txt">
+        <span class="ds-tile ds-tile--primary feat-ico"><i data-i="text-cursor" data-s="22"></i></span>
+        <h2>Campi che si scrivono da soli.</h2>
+        <p>Carta, scadenza, IBAN, codice fiscale, telefono, importi. Spazi, punti e maiuscole li mette lo script mentre scrivi; il valore salvato resta pulito.</p>
+        <div class="chips"><span class="ds-chip">CardField</span><span class="ds-chip">FormattedFields</span><span class="ds-chip">AmountField</span><span class="ds-chip">OtpField</span></div>
+        <a class="more" href="docs.html#c-CardField">Vedi i campi <svg class="i i--sm"><use href="#i-arrow-right"/></svg></a>
+      </div>
+      <div class="demo ds-glass"><div class="demo-in" id="d-form"></div></div>
+    </section>
+
+    <section class="feat flip rv">
+      <div class="feat-txt">
+        <span class="ds-tile ds-tile--primary feat-ico"><i data-i="sparkles" data-s="22"></i></span>
+        <h2>Illustrazioni che respirano.</h2>
+        <p>68 disegni per vuoti, esiti e messaggi: vetro smerigliato sopra un alone tenue, un bollino di primario, scintille d'oro negli esiti belli. Si muovono piano e prendono i colori dal primario.</p>
+        <div class="chips"><span class="ds-chip">68 illustrazioni</span><span class="ds-chip">Animate in CSS</span><span class="ds-chip">Tre misure</span></div>
+        <a class="more" href="docs.html#p-illustrazioni">Sfoglia le illustrazioni <svg class="i i--sm"><use href="#i-arrow-right"/></svg></a>
+      </div>
+      <div class="demo ds-glass"><div class="demo-in" id="d-ill"></div></div>
+    </section>
+
+    <section class="feat rv">
+      <div class="feat-txt">
+        <span class="ds-tile ds-tile--primary feat-ico"><i data-i="loader" data-s="22"></i></span>
+        <h2>Anche l'attesa ha la sua luce.</h2>
+        <p>38 modi di aspettare in sei famiglie. Sotto 300 ms niente, poi lo scheletro di vetro della forma vera, da 2 secondi la frase, da 10 «Ci vuole più del solito». Il segno di Lumen è la sfera che respira.</p>
+        <div class="chips"><span class="ds-chip">Waits</span><span class="ds-chip">Loading</span><span class="ds-chip">Progress</span><span class="ds-chip">Hold</span></div>
+        <a class="more" href="docs.html#c-Waits">Vedi le attese <svg class="i i--sm"><use href="#i-arrow-right"/></svg></a>
+      </div>
+      <div class="demo ds-glass"><div class="demo-in" id="d-wait"></div></div>
+    </section>
+
+    <section class="feat flip rv">
+      <div class="feat-txt">
+        <span class="ds-tile ds-tile--primary feat-ico"><i data-i="chart" data-s="22"></i></span>
+        <h2>Grafici leggibili al primo colpo.</h2>
+        <p>Linee, barre, ciambelle, imbuti, mappe di calore e ragnatele in SVG, senza librerie. Otto serie a luminosità uguale, numeri in cifre tabellari, assi in italiano.</p>
+        <div class="chips"><span class="ds-chip">LineChart</span><span class="ds-chip">BarChart</span><span class="ds-chip">DonutChart</span><span class="ds-chip">Heatmap</span></div>
+        <a class="more" href="docs.html#c-LineChart">Vedi i grafici <svg class="i i--sm"><use href="#i-arrow-right"/></svg></a>
+      </div>
+      <div class="demo ds-glass"><div class="demo-in" id="d-chart"></div></div>
+    </section>
+  </div>
+
+  <section class="wrap rv">
+    <div class="numbers ds-glass">
+      <div><b>{{COMPS}}</b><span>componenti</span></div>
+      <div><b>68</b><span>illustrazioni animate</span></div>
+      <div><b>38</b><span>modi di aspettare</span></div>
+      <div><b>1</b><span>colore per tutto il resto</span></div>
+    </div>
+  </section>
+
+  <section class="wrap rv">
+    <div class="final ds-moment">
+      <span class="ds-brand__mark final-mark"><svg class="i"><use href="#i-spark"/></svg></span>
+      <h2>Il prossimo prodotto si accende da qui.</h2>
+      <p>Apri la documentazione, prova i componenti dal vivo con il tuo colore e copia il markup che ti serve.</p>
+      <div class="cta">
+        <a class="ds-btn ds-btn--on-brand ds-btn--lg" href="docs.html">Documentazione <svg class="i"><use href="#i-arrow-right"/></svg></a>
+        <a class="ds-btn ds-btn--glass ds-btn--lg" href="https://github.com/deredde/lumen" target="_blank" rel="noopener"><i data-i="github" data-s="20"></i> Vai alla repo</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap site-foot">
+  <span class="ds-brand"><span class="ds-brand__mark"><svg class="i i--sm"><use href="#i-spark"/></svg></span>Lumen</span>
+  <span class="t-meta">Licenza MIT · <a href="docs.html">Documentazione</a> · <a href="https://github.com/deredde/lumen" target="_blank" rel="noopener">GitHub</a></span>
+</footer>
+<script src="assets/landing.js"></script>
+</body>
+</html>

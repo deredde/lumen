@@ -1,0 +1,29 @@
+<!-- @dsCard group="Date e ore" height=295 -->
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WeekCalendar · anteprima</title><style>
+html,body{margin:0;background:var(--ground)}body{min-height:100vh}
+.p{padding:24px;display:flex;flex-direction:column;gap:20px;min-height:100vh;box-sizing:border-box}
+.p-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.p-col{display:flex;flex-direction:column;gap:14px}
+.p-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.p-lab{font:600 11px/14px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.p-pop{position:relative;min-height:200px}
+.p-fs{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.p-phone{position:relative;width:360px;max-width:100%;border-radius:32px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0);background:var(--ground);flex:none}
+.p-desk{position:relative;width:100%;border-radius:20px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0)}
+.pg-scroll{position:absolute;inset:0;overflow:auto;scrollbar-width:none}.pg-scroll::-webkit-scrollbar{display:none}.p-week{grid-template-columns:36px repeat(5,minmax(0,1fr))}.p-week>div{background:var(--glass-solid);min-height:56px;padding:4px}.p-wh{font:var(--text-label);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-muted);min-height:32px!important;display:grid;place-items:center}.p-wt{font:var(--text-meta);color:var(--ink-muted);text-align:right}
+</style></head>
+<body>
+<div class="ds ds-backdrop p">
+<div class="ds-glass ds-pad"><div class="ds-cal p-week"><div class="p-wh"></div><div class="p-wh">Lun 1</div><div class="p-wh">Mar 2</div><div class="p-wh">Mer 3</div><div class="p-wh">Gio 4</div><div class="p-wh">Ven 5</div>
+<div class="p-wt">9</div><div class="p-wc"><div class="ds-cal__block ds-cal__block--booking">Sala A · Rossi</div></div><div class="p-wc"></div><div class="p-wc"><div class="ds-cal__block ds-cal__block--session">Yoga · 12/16</div></div><div class="p-wc"></div><div class="p-wc"><div class="ds-cal__block ds-cal__block--blocked">Chiuso · pulizie</div></div>
+<div class="p-wt">11</div><div class="p-wc"></div><div class="p-wc"><div class="ds-cal__block ds-cal__block--event"><svg class="i i--sm"><use href="#i-spark"/></svg> Workshop</div></div><div class="p-wc"></div><div class="p-wc"><div class="ds-cal__block ds-cal__block--booking">Sala B · Conti</div></div><div class="p-wc"></div>
+<div class="p-wt">14</div><div class="p-wc"><div class="ds-cal__block ds-cal__block--session">Pilates · 8/10</div></div><div class="p-wc"></div><div class="p-wc"></div><div class="p-wc"><div class="ds-cal__block ds-cal__block--event"><svg class="i i--sm"><use href="#i-spark"/></svg> Serata soci</div></div><div class="p-wc"></div></div></div>
+</div>
+<script>
+Lumen.boot();
+
+</script>
+</body>
+</html>

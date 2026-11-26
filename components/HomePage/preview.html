@@ -1,0 +1,31 @@
+<!-- @dsCard group="Pagine" height=780 page -->
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HomePage · anteprima</title><style>
+html,body{margin:0;background:var(--ground)}body{min-height:100vh}
+.p{padding:24px;display:flex;flex-direction:column;gap:20px;min-height:100vh;box-sizing:border-box}
+.p-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.p-col{display:flex;flex-direction:column;gap:14px}
+.p-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.p-lab{font:600 11px/14px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.p-pop{position:relative;min-height:200px}
+.p-fs{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.p-phone{position:relative;width:360px;max-width:100%;border-radius:32px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0);background:var(--ground);flex:none}
+.p-desk{position:relative;width:100%;border-radius:20px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0)}
+.pg-scroll{position:absolute;inset:0;overflow:auto;scrollbar-width:none}.pg-scroll::-webkit-scrollbar{display:none}
+</style></head>
+<body>
+<div class="ds ds-backdrop p">
+<div class="p-row" style="align-items:start"><div class="p-phone" style="height:720px"><div class="ds ds-backdrop pg-scroll"><div class="ds-page has-nav"><div class="ds-appbar ds-appbar--large"><span class="ds-appbar__title">Home</span><div class="ds-appbar__actions" style="margin-left:auto"><button class="ds-icon-btn" aria-label="Notifiche"><svg class="i"><use href="#i-bell"/></svg><span class="ds-count ds-count--dot"></span></button><span class="ds-avatar ds-avatar--sm">MR</span></div><div class="ds-appbar__big"><span class="t-label">Mer 25 novembre</span><h1 class="t-title-page">Ciao, Marta</h1></div></div>
+<a class="ds-strip ds-strip--soon" href="#"><span class="ds-strip__dot"></span>Pilates · inizia tra 42 min<span class="ds-strip__end">Sala B</span></a>
+<div class="ds-glass ds-glass--brand" style="margin-top:12px;padding:20px;display:flex;flex-direction:column;gap:8px"><span class="t-label">Il tuo abbonamento</span><b class="t-num-hero">8 ingressi</b><span class="t-meta">Rinnovo il 3 dicembre</span><div class="ds-progress ds-progress--thin"><div class="ds-progress__track"><div class="ds-progress__bar" style="--p:60%"></div></div></div></div>
+<section class="ds-section"><div class="ds-section__head"><h2 class="t-title-section">Per te questa settimana</h2><a class="ds-link t-meta" href="#">Vedi tutti</a></div><div class="ds-rail"><a class="ds-mcard ds-glass" href="#"><div class="ds-mcard__head"><div class="ds-mcard__cover"></div><div class="ds-mcard__date"><b>27</b><span>nov</span></div></div><div class="ds-mcard__body"><span class="t-label">Yoga · Base</span><b class="t-card-title">Vinyasa al tramonto</b><div class="ds-mcard__foot"><span class="ds-pill"><svg class="i i--sm"><use href="#i-clock"/></svg> 18:30</span><span class="ds-price">€ 12</span></div></div></a><a class="ds-mcard ds-glass" href="#"><div class="ds-mcard__head"><div class="ds-mcard__cover" style="--cover:radial-gradient(80% 140% at 85% 0%,var(--chart-4),var(--glow-dark))"></div><div class="ds-mcard__date"><b>29</b><span>nov</span></div></div><div class="ds-mcard__body"><span class="t-label">Workshop</span><b class="t-card-title">Respirazione</b><div class="ds-mcard__foot"><span class="ds-pill"><svg class="i i--sm"><use href="#i-clock"/></svg> 10:00</span><span class="ds-price">Gratis</span></div></div></a></div></section>
+<section class="ds-section"><div class="ds-section__head"><h2 class="t-title-section">Le tue prenotazioni</h2></div><div class="ds-glass ds-list"><a class="ds-item" href="#"><span class="ds-tile ds-tile--primary"><svg class="i"><use href="#i-dumbbell"/></svg></span><div class="ds-item__body"><b class="t-card-title">Pilates</b><span class="t-meta">Oggi · 18:00 · Sala B</span></div><span class="ds-status ds-status--ok">Confermata</span></a><a class="ds-item" href="#"><span class="ds-tile"><svg class="i"><use href="#i-leaf"/></svg></span><div class="ds-item__body"><b class="t-card-title">Yoga</b><span class="t-meta">Ven 27 · 18:30</span></div><span class="ds-status ds-status--warn">In attesa</span></a></div></section></div>
+<nav class="ds-nav ds-glass--thick"><a class="ds-nav__item" aria-current="page" href="#"><svg class="i"><use href="#i-home"/></svg>Home</a><a class="ds-nav__item" href="#"><svg class="i"><use href="#i-compass"/></svg>Esplora</a><a class="ds-nav__item" href="#"><svg class="i"><use href="#i-calendar"/></svg>Prenota</a><a class="ds-nav__item" href="#"><svg class="i"><use href="#i-user"/></svg>Profilo</a></nav></div></div></div>
+</div>
+<script>
+Lumen.boot();
+
+</script>
+</body>
+</html>

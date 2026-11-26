@@ -1,0 +1,31 @@
+<!-- @dsCard group="Illustrazioni" height=510 -->
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>IllPersone · anteprima</title><style>
+html,body{margin:0;background:var(--ground)}body{min-height:100vh}
+.p{padding:24px;display:flex;flex-direction:column;gap:20px;min-height:100vh;box-sizing:border-box}
+.p-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.p-col{display:flex;flex-direction:column;gap:14px}
+.p-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.p-lab{font:600 11px/14px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.p-pop{position:relative;min-height:200px}
+.p-fs{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.p-phone{position:relative;width:360px;max-width:100%;border-radius:32px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0);background:var(--ground);flex:none}
+.p-desk{position:relative;width:100%;border-radius:20px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0)}
+.pg-scroll{position:absolute;inset:0;overflow:auto;scrollbar-width:none}.pg-scroll::-webkit-scrollbar{display:none}.ill-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
+.ill-tile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:16px 10px 12px;border-radius:var(--radius-card);cursor:pointer;min-width:0}
+.ill-tile .ds-ill{margin-bottom:6px}
+.ill-tile b{font:600 13px/18px var(--font-sans)}
+.ill-tile .t-meta{font-size:12px;line-height:16px;text-wrap:balance}
+.ill-tile code{font:var(--text-code);font-size:11px;color:var(--ink-faint)}
+.ill-tile .ds-status{transform:scale(.9)}
+</style></head>
+<body>
+<div class="ds ds-backdrop p">
+<div class="ill-tiles"><div class="ill-tile ds-glass" tabindex="0"><div data-ill="registry-missing" data-size="112"></div><b>Non è in elenco</b><span class="t-meta">«…» non è tra i contatti</span><span class="p-row" style="gap:4px;justify-content:center;margin-top:4px"><span class="ds-status ds-status--muted">Vuoto</span><code>registry-missing</code></span></div><div class="ill-tile ds-glass" tabindex="0"><div data-ill="clients-first" data-size="112"></div><b>Nessun cliente ancora</b><span class="t-meta">Aggiungi il primo cliente</span><span class="p-row" style="gap:4px;justify-content:center;margin-top:4px"><span class="ds-status ds-status--info">Primo uso</span><code>clients-first</code></span></div><div class="ill-tile ds-glass" tabindex="0"><div data-ill="suppliers-first" data-size="112"></div><b>Nessun fornitore ancora</b><span class="t-meta">Aggiungi il primo fornitore</span><span class="p-row" style="gap:4px;justify-content:center;margin-top:4px"><span class="ds-status ds-status--info">Primo uso</span><code>suppliers-first</code></span></div><div class="ill-tile ds-glass" tabindex="0"><div data-ill="contact-not-found" data-size="112"></div><b>Contatto non trovato</b><span class="t-meta">Questo contatto non si trova</span><span class="p-row" style="gap:4px;justify-content:center;margin-top:4px"><span class="ds-status ds-status--bad">Errore</span><code>contact-not-found</code></span></div><div class="ill-tile ds-glass" tabindex="0"><div data-ill="item-not-found" data-size="112"></div><b>Prodotto non trovato</b><span class="t-meta">Questo prodotto non è a catalogo</span><span class="p-row" style="gap:4px;justify-content:center;margin-top:4px"><span class="ds-status ds-status--muted">Vuoto</span><code>item-not-found</code></span></div><div class="ill-tile ds-glass" tabindex="0"><div data-ill="duplicate" data-size="112"></div><b>Possibile doppione</b><span class="t-meta">C'è già qualcuno con questa email</span><span class="p-row" style="gap:4px;justify-content:center;margin-top:4px"><span class="ds-status ds-status--warn">Avviso</span><code>duplicate</code></span></div></div>
+</div>
+<script>
+Lumen.boot();
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><title>Lumen · copertina</title><style>
+html,body{margin:0;background:var(--ground)}
+.cv{position:relative;width:960px;height:288px;overflow:hidden;background:var(--ground)}
+.cv svg{position:absolute;inset:0;width:960px;height:288px}
+.b-primary{fill:var(--primary)} .b-accent{fill:var(--accent)} .b-deep{fill:var(--primary-deep)} .b-info{fill:var(--chart-4)} .b-tint{fill:var(--primary-soft)}
+.r-card{rx:var(--radius-card);ry:var(--radius-card)} .r-sheet{rx:var(--radius-sheet);ry:var(--radius-sheet)} .r-pill48{rx:48px;ry:48px} .r-tile{rx:var(--radius-tile);ry:var(--radius-tile)}
+.ray{fill:none;stroke:var(--accent-hi);stroke-width:2;stroke-linecap:round}
+.ray--on{stroke:var(--on-brand);opacity:.55}
+.cv__text{position:absolute;left:48px;bottom:40px;max-width:440px;display:flex;flex-direction:column;gap:8px}
+.cv__name{font:800 120px/.92 var(--font-display);letter-spacing:-0.045em;color:var(--ink);margin:0}
+.cv__tag{font:500 14px/20px var(--font-sans);color:var(--ink-muted);margin:0}
+</style></head>
+<body>
+<div class="cv">
+<!--
+  blocchi: primary 208×232 (radius-sheet, esce in alto), accent 224×96 (pill, esce a destra), primary-deep 144×112 (radius-card, esce in basso), chart-4 80×64 (radius-tile), primary-soft 96×48 (pill)
+  disposizione: una lastra alta di primario con satelliti a destra, come la luce del brand che si allarga dal centro caldo
+  motivo: quarti di cerchio concentrici (riga «motivo letterale: lente, luce»): Lumen è luce e vetro, le onde partono dall'angolo in alto come il bagliore delle copertine
+  scale: passi space-4/6/8/12/16 per distanze e lati, raggi radius-tile/card/sheet/pill; cinque archi a passo space-8 (32px)
+-->
+<svg viewBox="0 0 960 288" aria-hidden="true">
+  <rect class="b-primary r-sheet" x="512" y="-28" width="208" height="232"/>
+  <rect class="b-accent r-pill48" x="736" y="32" width="256" height="96"/>
+  <rect class="b-deep r-card" x="736" y="144" width="144" height="176"/>
+  <rect class="b-info r-tile" x="896" y="144" width="64" height="64"/>
+  <rect class="b-tint r-pill48" x="512" y="220" width="208" height="48"/>
+  <g>
+    <path class="ray ray--on" d="M720 76 A 76 76 0 0 1 644 0"/>
+    <path class="ray ray--on" d="M720 108 A 108 108 0 0 1 612 0"/>
+    <path class="ray ray--on" d="M720 140 A 140 140 0 0 1 580 0"/>
+    <path class="ray ray--on" d="M720 172 A 172 172 0 0 1 548 0"/>
+  </g>
+</svg>
+<div class="cv__text"><h1 class="cv__name">Lumen</h1><p class="cv__tag">Vetro, luce del brand e tutto da un solo colore.</p></div>
+</div>
+</body>
+</html>

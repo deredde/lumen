@@ -1,0 +1,44 @@
+<!-- @dsCard group="Attese" height=804 -->
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WaitFullscreen · anteprima</title><style>
+html,body{margin:0;background:var(--ground)}body{min-height:100vh}
+.p{padding:24px;display:flex;flex-direction:column;gap:20px;min-height:100vh;box-sizing:border-box}
+.p-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.p-col{display:flex;flex-direction:column;gap:14px}
+.p-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.p-lab{font:600 11px/14px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.p-pop{position:relative;min-height:200px}
+.p-fs{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.p-phone{position:relative;width:360px;max-width:100%;border-radius:32px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0);background:var(--ground);flex:none}
+.p-desk{position:relative;width:100%;border-radius:20px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0)}
+.pg-scroll{position:absolute;inset:0;overflow:auto;scrollbar-width:none}.pg-scroll::-webkit-scrollbar{display:none}.w-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
+.w-cell{border-radius:var(--radius-card);display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.w-stage{flex:1;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px 16px;position:relative}
+.w-stage--top{justify-content:flex-start;align-items:stretch}
+.w-cap{display:grid;gap:2px;padding:12px 16px 14px;border-top:1px solid var(--line-subtle)}
+.w-cap__h{display:flex;gap:8px;align-items:baseline}
+.w-cap__n{font:var(--text-code);color:var(--ink-accent)}
+.w-cap code{font:var(--text-code);font-size:11px;color:var(--ink-faint);margin-left:auto}
+.w-cap p{margin:0;font:var(--text-meta);color:var(--ink-muted)}
+.w-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center}
+.w-mini{width:100%;max-width:320px}
+.w-ph{width:220px;max-width:100%;border-radius:26px;overflow:hidden;border:1px solid var(--line);height:250px;position:relative}
+</style></head>
+<body>
+<div class="ds ds-backdrop p">
+<div class="w-grid">
+<div class="w-cell ds-glass"><div class="w-stage"><div class="w-ph"><div class="ds-boot" role="status" aria-label="Avvio" style="position:absolute;inset:0"><span class="ds-boot__mark"><svg class="i"><use href="#i-spark"/></svg></span><span class="ds-boot__name">Lumen</span><span class="ds-boot__bar"></span><span class="ds-boot__msg" style="animation-delay:0s">Preparo la tua settimana</span></div></div></div><div class="w-cap"><div class="w-cap__h"><span class="w-cap__n">28</span><b class="t-body-strong">Avvio</b><code>ds-boot</code></div><p>All'apertura dell'app: il marchio sulla luce del brand.</p></div></div>
+<div class="w-cell ds-glass"><div class="w-stage"><div class="ds-signload"><span class="ds-signload__ring"><span class="ds-avatar ds-avatar--gold">GF</span></span><b class="t-card-title">Entro come Giulia Ferri</b><span class="t-meta">Socia Gold · Milano Isola</span></div></div><div class="w-cap"><div class="w-cap__h"><span class="w-cap__n">29</span><b class="t-body-strong">Accesso in corso</b><code>ds-signload</code></div><p>Dopo il login, finché non arriva la prima pagina.</p></div></div>
+<div class="w-cell ds-glass"><div class="w-stage"><div class="ds-ctxswitch"><span class="ds-chip ds-ctxswitch__from"><svg class="i i--sm"><use href="#i-pin"/></svg>Navigli</span><span class="ds-ctxswitch__dots"><i></i><i></i><i></i></span><span class="ds-chip" style="border-color:color-mix(in oklch,var(--primary-text) 45%,transparent)"><svg class="i i--sm"><use href="#i-pin"/></svg>Isola</span></div><span class="t-meta">Passo a Milano Isola</span></div><div class="w-cap"><div class="w-cap__h"><span class="w-cap__n">30</span><b class="t-body-strong">Cambio di sede</b><code>ds-ctxswitch</code></div><p>Cambia il contesto e cambiano tutti i dati.</p></div></div>
+<div class="w-cell ds-glass"><div class="w-stage"><div class="ds-glass--thick w-mini" style="border-radius:var(--radius-sheet);padding:18px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow-modal)"><b class="t-card-title">Annullare la prenotazione?</b><p class="t-meta" style="margin:0">Ti rimborsiamo € 36,00 entro 5 giorni.</p><div class="p-row" style="justify-content:flex-end"><button class="ds-btn ds-btn--sm" type="button" disabled>Tienila</button><button class="ds-btn ds-btn--sm ds-btn--danger-solid is-loading" type="button" aria-busy="true">Annullo</button></div></div></div><div class="w-cap"><div class="w-cap__h"><span class="w-cap__n">31</span><b class="t-body-strong">Dialog in attesa</b><code>is-loading</code></div><p>Il bottone carica, Annulla si spegne, il velo non chiude.</p></div></div>
+<div class="w-cell ds-glass"><div class="w-stage"><div class="ds-paywait ds-glass--thick"><span class="ds-orb" role="status" aria-label="Caricamento"><span class="ds-orb__core"></span></span><span class="ds-paywait__amount tnum">€ 45,00</span><b class="t-body-strong">Registro il pagamento</b><span class="t-meta">Non chiudere la pagina</span></div></div><div class="w-cap"><div class="w-cap__h"><span class="w-cap__n">32</span><b class="t-body-strong">Pagamento in elaborazione</b><code>ds-paywait</code></div><p>L'importo in vista. Niente Annulla: il pagamento non si ferma a metà.</p></div></div>
+<div class="w-cell ds-glass"><div class="w-stage"><div class="ds-sendmail"><span class="ds-sendmail__tile"><svg class="i"><use href="#i-send"/></svg></span><span class="t-body-strong">Invio la ricevuta</span><span class="t-meta">a giulia@esempio.it</span></div></div><div class="w-cap"><div class="w-cap__h"><span class="w-cap__n">33</span><b class="t-body-strong">Invio email</b><code>ds-sendmail</code></div><p>L'aeroplanino oscilla nella tessera di vetro.</p></div></div>
+</div>
+</div>
+<script>
+Lumen.boot();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="it" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Documentazione · Lumen</title>
+{{META:docs}}
+<link rel="stylesheet" href="assets/lumen/tokens.css">
+<link rel="stylesheet" href="assets/lumen/bundle.css">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/lumen/bundle.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/docs-data.js"></script>
+</head>
+<body class="ds site docs-page">
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="nav-wrap">
+  <header class="ds-topbar ds-glass--thick site-nav">
+    <button class="ds-icon-btn side-toggle" id="side-btn" type="button" aria-label="Apri il menu" aria-expanded="false"><i data-i="panel" data-s="20"></i></button>
+    <a class="ds-brand" href="./" aria-label="Lumen, pagina iniziale"><span class="ds-brand__mark"><svg class="i i--sm"><use href="#i-spark"/></svg></span>Lumen</a>
+    <nav class="ds-topnav nav-links" aria-label="Sezioni">
+      <a class="ds-nav__item" href="#p-introduzione">Guida</a>
+      <a class="ds-nav__item" href="#c-Button">Componenti</a>
+      <a class="ds-nav__item" href="#p-illustrazioni">Illustrazioni</a>
+      <a class="ds-nav__item" href="#p-colore">Colore</a>
+    </nav>
+    <div class="nav-end">
+      <a class="ds-icon-btn hide-sm" href="https://github.com/deredde/lumen" target="_blank" rel="noopener" aria-label="Lumen su GitHub"><i data-i="github" data-s="20"></i></a>
+      <button class="ds-icon-btn" id="theme-btn" type="button" aria-label="Cambia tema"></button>
+      <a class="ds-btn ds-btn--sm hide-sm" href="./"><svg class="i i--sm"><use href="#i-back"/></svg> Home</a>
+    </div>
+  </header>
+</div>
+<div class="docs">
+  <aside class="side ds-glass--thick" id="side" aria-label="Documentazione">
+    <div class="side-search"><svg class="i i--sm"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Cerca" aria-label="Cerca nella documentazione" autocomplete="off"><kbd>⌘K</kbd></div>
+    <nav id="toc"></nav>
+  </aside>
+  <main class="content" id="content" tabindex="-1"></main>
+</div>
+<script src="assets/docs.js"></script>
+</body>
+</html>

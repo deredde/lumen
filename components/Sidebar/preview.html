@@ -1,0 +1,30 @@
+<!-- @dsCard group="Navigazione" height=685 -->
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sidebar · anteprima</title><style>
+html,body{margin:0;background:var(--ground)}body{min-height:100vh}
+.p{padding:24px;display:flex;flex-direction:column;gap:20px;min-height:100vh;box-sizing:border-box}
+.p-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.p-col{display:flex;flex-direction:column;gap:14px}
+.p-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.p-lab{font:600 11px/14px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.p-pop{position:relative;min-height:200px}
+.p-fs{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.p-phone{position:relative;width:360px;max-width:100%;border-radius:32px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0);background:var(--ground);flex:none}
+.p-desk{position:relative;width:100%;border-radius:20px;border:1px solid var(--line-subtle);overflow:hidden;transform:translateZ(0)}
+.pg-scroll{position:absolute;inset:0;overflow:auto;scrollbar-width:none}.pg-scroll::-webkit-scrollbar{display:none}
+</style></head>
+<body>
+<div class="ds ds-backdrop p">
+<div class="ds-glass--thick ds-sidebar" style="width:240px;min-height:480px;border-radius:20px"><a class="ds-brand" href="#" style="padding:4px 8px 8px"><span class="ds-brand__mark">L</span>Lumen</a>
+<a class="ds-sidebar__item" aria-current="page" href="#"><svg class="i"><use href="#i-grid"/></svg> Oggi</a><a class="ds-sidebar__item" href="#"><svg class="i"><use href="#i-calendar"/></svg> Prenotazioni <span class="ds-count">4</span></a>
+<div class="ds-sidebar__group">Negozio</div><a class="ds-sidebar__item" href="#" aria-expanded="true"><svg class="i"><use href="#i-bag"/></svg> Prodotti <svg class="i i--sm"><use href="#i-next"/></svg></a><div class="ds-sidebar__sub"><a class="ds-sidebar__item" href="#">Catalogo</a><a class="ds-sidebar__item" aria-current="page" href="#">Magazzino</a><a class="ds-sidebar__item" href="#">Recensioni</a></div><a class="ds-sidebar__item" href="#"><svg class="i"><use href="#i-package"/></svg> Ordini <span class="ds-status ds-status--live">Live</span></a><a class="ds-sidebar__item" href="#"><svg class="i"><use href="#i-users"/></svg> Clienti</a>
+<div class="ds-sidebar__group">Conto</div><a class="ds-sidebar__item" href="#"><svg class="i"><use href="#i-wallet"/></svg> Pagamenti</a><a class="ds-sidebar__item" href="#"><svg class="i"><use href="#i-settings"/></svg> Impostazioni</a>
+<div class="ds-sidebar__foot"><span class="ds-avatar ds-avatar--sm">RT</span><div style="flex:1"><b style="font:600 13px/18px var(--font-sans)">Rita Testa</b><div class="t-meta">Proprietaria</div></div><button class="ds-icon-btn ds-icon-btn--sm" aria-label="Esci"><svg class="i"><use href="#i-logout"/></svg></button></div></div>
+</div>
+<script>
+Lumen.boot();
+
+</script>
+</body>
+</html>

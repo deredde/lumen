@@ -1,0 +1,29 @@
+# Lumen
+
+> Design system espressivo per app al pubblico, prenotazioni, e-commerce, eventi, community e landing: vetro, luce del brand e un solo colore (il primario) da cui un generatore OKLCH calcola tutti gli altri, con il contrasto verificato. Ricette CSS (classi ds- e t-), bundle.js senza dipendenze (window.Lumen), oltre 140 schede di componenti con anteprima, 68 illustrazioni animate, 38 attese, regole di scrittura in italiano. Tema scuro di base, anche chiaro. Chi costruisce con Lumen deve seguire le regole di regole.md: quando una richiesta va contro una regola, l'AI lo segnala con il codice e il perché, propone la via Lumen e, se la persona insiste, lo fa e segna la deroga.
+
+Leggi prima le istruzioni per le AI, poi le regole. Il markup esatto di ogni componente sta nella sua preview.html: non inventare classi.
+
+## Per le AI
+
+- [Istruzioni per le AI](https://raw.githubusercontent.com/deredde/lumen/main/AGENTS.md): cosa leggere, come costruire, come segnalare una richiesta contro Lumen
+- [Regole con il perché](https://raw.githubusercontent.com/deredde/lumen/main/regole.md): ogni regola con codice, perché e cosa fare invece
+- [Indice dei componenti](https://raw.githubusercontent.com/deredde/lumen/main/componenti.md): i componenti per gruppo, con le regole che li riguardano
+
+## Guida
+
+- [README](https://raw.githubusercontent.com/deredde/lumen/main/README.md): principi, voce, colore, tipografia, forma, movimento, icone, illustrazioni, attese
+- [Regole di default](https://raw.githubusercontent.com/deredde/lumen/main/default.md): come si comporta Lumen appena installato
+- [Pattern di pagina](https://raw.githubusercontent.com/deredde/lumen/main/pattern.md): home, dettaglio, percorso a passi, conferma, accesso, dashboard, elenco, landing, impostazioni
+- [Adattare Lumen a un progetto](https://raw.githubusercontent.com/deredde/lumen/main/adattare.md): cosa cambia (la marca, dal primario) e cosa resta
+
+## Codice
+
+- [Ricette dei componenti](https://raw.githubusercontent.com/deredde/lumen/main/components/bundle.css): tutte le classi ds- e t-
+- [Token](https://raw.githubusercontent.com/deredde/lumen/main/tokens.css): i valori in CSS, scuro e chiaro
+- [Schede dei componenti](https://github.com/deredde/lumen/tree/main/components): components/<Nome>/README.md e preview.html
+
+## Facoltativo
+
+- [Token in JSON](https://raw.githubusercontent.com/deredde/lumen/main/tokens.json): sorgente dei valori
+- [Confronto con i grandi design system](https://raw.githubusercontent.com/deredde/lumen/main/confronto.md): cosa c'è e cosa manca
