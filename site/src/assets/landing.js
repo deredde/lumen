@@ -22,10 +22,10 @@
   }
 
   // ---------- installazione ----------
-  var INST = [["git", "git clone https://github.com/deredde/lumen"], ["html", '<link rel="stylesheet" href="lumen/tokens.css">\n<link rel="stylesheet" href="lumen/components/bundle.css">\n<script src="lumen/components/bundle.js"></script>']];
+  var INST = [["github", "https://github.com/deredde/lumen"]];
   function install() {
     var el = $("#install"); if (!el) return;
-    el.innerHTML = INST.map(function (x, i) { return '<div class="inst-row"><span class="inst-k">' + x[0] + '</span><pre>' + x[1].replace(/&/g, "&amp;").replace(/</g, "&lt;") + '</pre><button type="button" class="ds-icon-btn ds-icon-btn--sm" data-inst="' + i + '" aria-label="Copia">' + ic("copy", "i--sm") + "</button></div>"; }).join("");
+    el.innerHTML = INST.map(function (x, i) { return '<div class="inst-row">' + S.icon("github", 18) + '<pre>' + x[1].replace(/&/g, "&amp;").replace(/</g, "&lt;") + '</pre><button type="button" class="ds-icon-btn ds-icon-btn--sm" data-inst="' + i + '" aria-label="Copia">' + ic("copy", "i--sm") + "</button></div>"; }).join("");
     el.addEventListener("click", function (e) { var b = e.target.closest("[data-inst]"); if (b) S.copy(INST[+b.getAttribute("data-inst")][1], function () { S.toast("Copiato"); }); });
   }
 

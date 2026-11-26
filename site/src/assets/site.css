@@ -40,11 +40,11 @@ body.site { margin: 0; min-height: 100vh; background: transparent; overflow-x: h
 .hero-txt h1 em { font-style: normal; background: linear-gradient(100deg, var(--primary-text), var(--accent) 80%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .hero-txt .lead { font: var(--text-lead); font-size: 19px; line-height: 28px; max-width: 34em; }
 .cta { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
-.install { padding: 14px; display: flex; flex-direction: column; gap: 8px; border-radius: var(--radius-card); max-width: 560px; }
+.install { padding: 8px; display: flex; flex-direction: column; gap: 8px; border-radius: var(--radius-card); max-width: 460px; }
 .install-head { display: flex; justify-content: space-between; padding: 0 4px; }
-.inst-row { display: grid; grid-template-columns: 44px 1fr auto; gap: 10px; align-items: start; padding: 10px 6px 10px 12px; border-radius: var(--radius-btn); background: var(--fill-well); border: 1px solid var(--line); }
+.inst-row { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; color: var(--ink-muted); padding: 10px 6px 10px 12px; border-radius: var(--radius-btn); background: var(--fill-well); border: 1px solid var(--line); }
 .inst-k { font: 600 11px/22px var(--font-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faint); }
-.inst-row pre { margin: 0; font: 500 13px/22px ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--ink); white-space: pre; overflow-x: auto; scrollbar-width: none; }
+.inst-row pre { margin: 0; font: 500 14px/22px ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--ink); white-space: pre; overflow-x: auto; scrollbar-width: none; }
 .inst-row pre::-webkit-scrollbar { display: none; }
 
 .stage { position: relative; height: 700px; perspective: 1400px; }
@@ -210,6 +210,7 @@ body.site { margin: 0; min-height: 100vh; background: transparent; overflow-x: h
   .fl-toast { left: 50%; margin-left: -125px; top: -6px; width: 250px; }
   .fl-ticket { right: -4%; top: 360px; width: 170px; }
   .fl-ticket .tk-qr { width: 70px; height: 70px; }
+  .inst-row pre { font-size: 12.5px; letter-spacing: -0.02em; }
   .demo { padding: 6px; border-radius: 24px; }
   .demo-in { padding: 14px; }
   .ills { grid-template-columns: repeat(2, 1fr); }
